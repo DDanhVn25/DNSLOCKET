@@ -614,7 +614,53 @@ if (typeof $response === "undefined" || $response === null) {
             gold_required: false,
             requires_gold: false,
             is_free: true,
+
+            // ============================================================
+            // DANH SÁCH CÁC MỤC HIỂN THỊ TRONG BẢNG CHỌN (FILTER SHEET)
+            // ============================================================
             sheet_filters: [
+                {
+                    title: { en: "PhotoBooth 4 ảnh 📸", vn: "PhotoBooth 4 ảnh 📸" },
+                    filter_ids: [
+                        "pb_thu_giang_sinh",
+                        "pb_giang_sinh_tuyet_xanh",
+                        "pb_sinh_nhat_y2k",
+                        "pb_smile",
+                        "pb_vintage_film"
+                    ]
+                },
+                {
+                    title: { en: "Khung Đu Theo Idol ✨", vn: "Khung Đu Theo Idol ✨" },
+                    filter_ids: [
+                        "idol_neymar_jr",
+                        "idol_erling_haaland",
+                        "idol_jack97",
+                        "idol_quang_hung_masterd",
+                        "idol_son_tung_mtp",
+                        "idol_hieuthuhai"
+                    ]
+                },
+                {
+                    title: { en: "Trường Lớp 🎓", vn: "Trường Lớp 🎓" },
+                    filter_ids: [
+                        "school_neu",
+                        "school_back_to_school",
+                        "school_tmu",
+                        "school_duy_tan",
+                        "school_ftu",
+                        "school_hust"
+                    ]
+                },
+                {
+                    title: { en: "Hai Đứa Một Khung 💕", vn: "Hai Đứa Một Khung 💕" },
+                    filter_ids: [
+                        "couple_camera_kep",
+                        "couple_polaroid_vintage",
+                        "couple_giang_sinh_len_am",
+                        "couple_soulmate"
+                    ]
+                },
+                // Giữ lại các mục mặc định bên dưới
                 { title: { en: "Goofy" }, filter_ids: ["okay_wig", "influencer", "looks_maxxing", "toothless", "bye_brows"] },
                 { title: { en: "Looks" }, filter_ids: ["bowling_ball", "blonde_bleached", "beard", "bob_cut", "buns", "tatted", "mohawk", "braces", "bye_brows"] },
                 { title: { en: "Celebrate" }, filter_ids: ["slimed", "princess", "disco_lights", "cash_money", "happy_birthday"] },
@@ -622,7 +668,196 @@ if (typeof $response === "undefined" || $response === null) {
                 { title: { en: "Costumes" }, filter_ids: ["wedding", "cowboy_cowgirl", "giraffe", "clown"] },
                 { title: { en: "Holidays" }, filter_ids: ["easter_bunney_cutout", "easter_chick_cutout", "bearded", "leprechaun", "lucky_face", "sweet_hearts", "elf_cutout", "santa_cutout", "frosty"] }
             ],
+
+            // ============================================================
+            // KHAI BÁO CHI TIẾT TỪNG KHUNG (BẠN TỰ DÁN LINK ẢNH VÀO ĐÂY)
+            // ============================================================
+            custom_filters: [
+                // --- 1. PHOTOBOOTH 4 ẢNH ---
+                {
+                    id: "pb_thu_giang_sinh",
+                    name: "Thư Giáng Sinh",
+                    localized_name: { en: "Thư Giáng Sinh", vn: "Thư Giáng Sinh" },
+                    icon_url: "LINK_ANH_ICON_CUA_BAN_1.png",
+                    overlay_url: "LINK_ANH_KHUNG_PNG_1.png",
+                    layout: "grid_2x2"
+                },
+                {
+                    id: "pb_giang_sinh_tuyet_xanh",
+                    name: "Giáng Sinh Tuyết Xanh",
+                    localized_name: { en: "Giáng Sinh Tuyết Xanh", vn: "Giáng Sinh Tuyết Xanh" },
+                    icon_url: "LINK_ANH_ICON_CUA_BAN_2.png",
+                    overlay_url: "LINK_ANH_KHUNG_PNG_2.png",
+                    layout: "grid_2x2"
+                },
+                {
+                    id: "pb_sinh_nhat_y2k",
+                    name: "Sinh Nhật Y2K",
+                    localized_name: { en: "Sinh Nhật Y2K", vn: "Sinh Nhật Y2K" },
+                    icon_url: "LINK_ANH_ICON_CUA_BAN_3.png",
+                    overlay_url: "LINK_ANH_KHUNG_PNG_3.png",
+                    layout: "grid_2x2"
+                },
+                {
+                    id: "pb_smile",
+                    name: "Smile!",
+                    localized_name: { en: "Smile!", vn: "Smile!" },
+                    icon_url: "LINK_ANH_ICON_CUA_BAN_4.png",
+                    overlay_url: "LINK_ANH_KHUNG_PNG_4.png",
+                    layout: "grid_2x2"
+                },
+                {
+                    id: "pb_vintage_film",
+                    name: "Cuộn Phim Cổ Điển",
+                    localized_name: { en: "Cuộn Phim Cổ Điển", vn: "Cuộn Phim Cổ Điển" },
+                    icon_url: "LINK_ANH_ICON_CUA_BAN_5.png",
+                    overlay_url: "LINK_ANH_KHUNG_PNG_5.png",
+                    layout: "grid_2x2"
+                },
+
+                // --- 2. KHUNG ĐU THEO IDOL ---
+                {
+                    id: "idol_neymar_jr",
+                    name: "Neymar Jr.",
+                    localized_name: { en: "Neymar Jr.", vn: "Neymar Jr." },
+                    icon_url: "LINK_ANH_ICON_IDOL_1.png",
+                    overlay_url: "LINK_ANH_KHUNG_IDOL_1.png",
+                    layout: "grid_2x2"
+                },
+                {
+                    id: "idol_erling_haaland",
+                    name: "Erling Haaland",
+                    localized_name: { en: "Erling Haaland", vn: "Erling Haaland" },
+                    icon_url: "LINK_ANH_ICON_IDOL_2.png",
+                    overlay_url: "LINK_ANH_KHUNG_IDOL_2.png",
+                    layout: "grid_2x2"
+                },
+                {
+                    id: "idol_jack97",
+                    name: "Jack97",
+                    localized_name: { en: "Jack97", vn: "Jack97" },
+                    icon_url: "LINK_ANH_ICON_IDOL_3.png",
+                    overlay_url: "LINK_ANH_KHUNG_IDOL_3.png",
+                    layout: "grid_2x2"
+                },
+                {
+                    id: "idol_quang_hung_masterd",
+                    name: "Quang Hùng MasterD",
+                    localized_name: { en: "Quang Hùng MasterD", vn: "Quang Hùng MasterD" },
+                    icon_url: "LINK_ANH_ICON_IDOL_4.png",
+                    overlay_url: "LINK_ANH_KHUNG_IDOL_4.png",
+                    layout: "grid_2x2"
+                },
+                {
+                    id: "idol_son_tung_mtp",
+                    name: "Sơn Tùng M-TP",
+                    localized_name: { en: "Sơn Tùng M-TP", vn: "Sơn Tùng M-TP" },
+                    icon_url: "LINK_ANH_ICON_IDOL_5.png",
+                    overlay_url: "LINK_ANH_KHUNG_IDOL_5.png",
+                    layout: "grid_2x2"
+                },
+                {
+                    id: "idol_hieuthuhai",
+                    name: "HIEUTHUHAI",
+                    localized_name: { en: "HIEUTHUHAI", vn: "HIEUTHUHAI" },
+                    icon_url: "LINK_ANH_ICON_IDOL_6.png",
+                    overlay_url: "LINK_ANH_KHUNG_IDOL_6.png",
+                    layout: "grid_2x2"
+                },
+
+                // --- 3. TRƯỜNG LỚP ---
+                {
+                    id: "school_neu",
+                    name: "Đại học Kinh tế Quốc dân",
+                    localized_name: { en: "Đại học Kinh tế Quốc dân", vn: "Đại học Kinh tế Quốc dân" },
+                    icon_url: "LINK_ANH_ICON_TRUONG_1.png",
+                    overlay_url: "LINK_ANH_KHUNG_TRUONG_1.png",
+                    layout: "grid_2x2"
+                },
+                {
+                    id: "school_back_to_school",
+                    name: "Back to School",
+                    localized_name: { en: "Back to School", vn: "Back to School" },
+                    icon_url: "LINK_ANH_ICON_TRUONG_2.png",
+                    overlay_url: "LINK_ANH_KHUNG_TRUONG_2.png",
+                    layout: "grid_2x2"
+                },
+                {
+                    id: "school_tmu",
+                    name: "Đại học Thương mại",
+                    localized_name: { en: "Đại học Thương mại", vn: "Đại học Thương mại" },
+                    icon_url: "LINK_ANH_ICON_TRUONG_3.png",
+                    overlay_url: "LINK_ANH_KHUNG_TRUONG_3.png",
+                    layout: "grid_2x2"
+                },
+                {
+                    id: "school_duy_tan",
+                    name: "Đại học Duy Tân",
+                    localized_name: { en: "Đại học Duy Tân", vn: "Đại học Duy Tân" },
+                    icon_url: "LINK_ANH_ICON_TRUONG_4.png",
+                    overlay_url: "LINK_ANH_KHUNG_TRUONG_4.png",
+                    layout: "grid_2x2"
+                },
+                {
+                    id: "school_ftu",
+                    name: "Đại học Ngoại thương",
+                    localized_name: { en: "Đại học Ngoại thương", vn: "Đại học Ngoại thương" },
+                    icon_url: "LINK_ANH_ICON_TRUONG_5.png",
+                    overlay_url: "LINK_ANH_KHUNG_TRUONG_5.png",
+                    layout: "grid_2x2"
+                },
+                {
+                    id: "school_hust",
+                    name: "Đại học Bách khoa",
+                    localized_name: { en: "Đại học Bách khoa", vn: "Đại học Bách khoa" },
+                    icon_url: "LINK_ANH_ICON_TRUONG_6.png",
+                    overlay_url: "LINK_ANH_KHUNG_TRUONG_6.png",
+                    layout: "grid_2x2"
+                },
+
+                // --- 4. HAI ĐỨA MỘT KHUNG ---
+                {
+                    id: "couple_camera_kep",
+                    name: "Camera Kép",
+                    localized_name: { en: "Camera Kép", vn: "Camera Kép" },
+                    icon_url: "LINK_ANH_ICON_COUPLE_1.png",
+                    overlay_url: "LINK_ANH_KHUNG_COUPLE_1.png",
+                    layout: "dual_cam"
+                },
+                {
+                    id: "couple_polaroid_vintage",
+                    name: "Polaroid Vintage",
+                    localized_name: { en: "Polaroid Vintage", vn: "Polaroid Vintage" },
+                    icon_url: "LINK_ANH_ICON_COUPLE_2.png",
+                    overlay_url: "LINK_ANH_KHUNG_COUPLE_2.png",
+                    layout: "single"
+                },
+                {
+                    id: "couple_giang_sinh_len_am",
+                    name: "Giáng Sinh Len Ấm",
+                    localized_name: { en: "Giáng Sinh Len Ấm", vn: "Giáng Sinh Len Ấm" },
+                    icon_url: "LINK_ANH_ICON_COUPLE_3.png",
+                    overlay_url: "LINK_ANH_KHUNG_COUPLE_3.png",
+                    layout: "single"
+                },
+                {
+                    id: "couple_soulmate",
+                    name: "Soulmate",
+                    localized_name: { en: "Soulmate", vn: "Soulmate" },
+                    icon_url: "LINK_ANH_ICON_COUPLE_4.png",
+                    overlay_url: "LINK_ANH_KHUNG_COUPLE_4.png",
+                    layout: "single"
+                }
+            ],
+
+            // ============================================================
+            // DANH SÁCH ID HIỂN THỊ TRÊN THANH TRƯỢT NGANG NGOÀI CAMERA
+            // ============================================================
             picker_filters: [
+                "pb_thu_giang_sinh", "pb_giang_sinh_tuyet_xanh", "pb_sinh_nhat_y2k", "pb_smile", "pb_vintage_film",
+                "idol_neymar_jr", "idol_erling_haaland", "idol_jack97", "idol_quang_hung_masterd", "idol_son_tung_mtp", "idol_hieuthuhai",
+                "school_neu", "school_back_to_school", "school_tmu", "school_duy_tan", "school_ftu", "school_hust",
+                "couple_camera_kep", "couple_polaroid_vintage", "couple_giang_sinh_len_am", "couple_soulmate",
                 "okay_wig", "influencer", "looks_maxxing", "toothless", "bye_brows",
                 "bowling_ball", "blonde_bleached", "beard", "bob_cut", "buns",
                 "tatted", "mohawk", "braces", "slimed", "princess",
@@ -1498,7 +1733,7 @@ if (typeof $response === "undefined" || $response === null) {
 
             {
 
-                section: "🎨 đanh tồ",
+                section: "🎨 Nguyễn Ngọc Anh Tú",
 
                 items: [
 
@@ -1516,7 +1751,7 @@ if (typeof $response === "undefined" || $response === null) {
 
                             max_lines: 1,
 
-                            text: "đanh tồ",
+                            text: "Nguyễn Ngọc Anh Tú",
 
                             text_color: "#FFFFFF",
 
